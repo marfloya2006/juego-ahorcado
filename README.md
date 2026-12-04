@@ -46,7 +46,9 @@ docs/diagramas/
   diagramas-de-flujo.md
 ```
 
-`ahorcado.py` no usa `input()` ni `print()`, por eso se puede probar con `unittest`.
+La lectura del teclado (`input()`) y lo que se muestra en pantalla (`print()`) están
+en `main.py`. `ahorcado.py` solo tiene las reglas del juego; al no pedir datos por
+teclado, sus funciones se pueden probar con `unittest`.
 
 ## Estructuras usadas
 
